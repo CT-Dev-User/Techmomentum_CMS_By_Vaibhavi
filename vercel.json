@@ -1,0 +1,10 @@
+{
+  "buildCommand": "npm run build",
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://tmfromct.vercel.app/:path*"
+    }
+  ],
+  "cleanUrls": true
+}
